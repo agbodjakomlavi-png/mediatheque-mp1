@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Médiathèque IPNET - TP1 PHP (IT 231)
 
 **Étudiant :** Delson  
