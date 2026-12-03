@@ -1,0 +1,98 @@
+<?php
+/**
+ * Donnees du catalogue de la Mediatheque IPNET.
+ * TP1 : les donnees sont conservees dans un tableau PHP, sans base de donnees.
+ */
+
+$livres = [
+    [
+        'id' => 1,
+        'titre' => 'Les Misérables',
+        'auteur' => 'Victor Hugo',
+        'annee' => 1862,
+        'categorie' => 'Roman',
+        'prix' => 8500.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 2,
+        'titre' => 'L’Étranger',
+        'auteur' => 'Albert Camus',
+        'annee' => 1942,
+        'categorie' => 'Roman',
+        'prix' => 6000.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 3,
+        'titre' => 'Une si longue lettre',
+        'auteur' => 'Mariama Bâ',
+        'annee' => 1979,
+        'categorie' => 'Littérature africaine',
+        'prix' => 5500.00,
+        'disponible' => false,
+    ],
+    [
+        'id' => 4,
+        'titre' => 'L’enfant noir',
+        'auteur' => 'Camara Laye',
+        'annee' => 1953,
+        'categorie' => 'Littérature africaine',
+        'prix' => 5000.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 5,
+        'titre' => 'Introduction à l’algorithmique',
+        'auteur' => 'Thomas H. Cormen et al.',
+        'annee' => 2009,
+        'categorie' => 'Informatique',
+        'prix' => 18000.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 6,
+        'titre' => 'PHP et MySQL pour les nuls',
+        'auteur' => 'Cyril Pierre de Geyer',
+        'annee' => 2021,
+        'categorie' => 'Informatique',
+        'prix' => 12500.00,
+        'disponible' => false,
+    ],
+    [
+        'id' => 7,
+        'titre' => 'Le Petit Prince',
+        'auteur' => 'Antoine de Saint-Exupéry',
+        'annee' => 1943,
+        'categorie' => 'Conte',
+        'prix' => 4500.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 8,
+        'titre' => 'Candide',
+        'auteur' => 'Voltaire',
+        'annee' => 1759,
+        'categorie' => 'Conte',
+        'prix' => 4000.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 9,
+        'titre' => 'L’art de la programmation',
+        'auteur' => 'Donald Knuth',
+        'annee' => 1997,
+        'categorie' => 'Informatique',
+        'prix' => 22000.00,
+        'disponible' => true,
+    ],
+    [
+        'id' => 10,
+        'titre' => 'Le Vieux Nègre et la médaille',
+        'auteur' => 'Ferdinand Oyono',
+        'annee' => 1956,
+        'categorie' => 'Littérature africaine',
+        'prix' => 5200.00,
+        'disponible' => true,
+    ],
+];
